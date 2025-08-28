@@ -1,26 +1,4 @@
 ﻿
-//1)В единственной строке записан текст.
-//Для каждого слова из данного текста подсчитайте, сколько раз оно встречалось в этом тексте ранее.
- //Dictionary<string, int> key1 = new Dictionary<string, int>();
-//string text = "one two one tho three";
-//int col;
-//string temp;
-//for (int j = 0; j < text.Split().Length; j++)
-//{
-//    col = 0;
-//    temp = text.Split()[j];
-//    for (int i = 0; i < text.Split().Length; i++)
-//    {
-//        if (temp == text.Split()[i])
-//        {
-//            col++;
-//        }
-//    }
-//    if (!key1.ContainsKey(temp))
-//    {
-//        key1.Add(temp, col);
-//    }
-//}
 
 //foreach (var pair in key1)
 //{
