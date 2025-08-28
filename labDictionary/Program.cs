@@ -1,16 +1,5 @@
 ﻿
 
-//foreach (var pair in key1)
-//{
-//    Console.WriteLine(pair.Key + " = " + pair.Value);
-//}
-
-//2) президенты
-using static System.Net.Mime.MediaTypeNames;
-
-//Dictionary<string, int> key1 = new Dictionary<string, int>();
-//int col = Convert.ToInt32(Console.ReadLine());
-//string line;
 
 //for (int i = 0; i < col; i++)
 //{
