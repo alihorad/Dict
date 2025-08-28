@@ -1,6 +1,5 @@
 ﻿
 
-
 //for (int i = 0; i < col; i++)
 //{
 //    line = Console.ReadLine();
