@@ -1,10 +1,13 @@
 ﻿
 
-//for (int i = 0; i < col; i++)
+//foreach (var pair in key1)
 //{
-//    line = Console.ReadLine();
-//    string s1 = line.Split()[0];
-//    int s2 = Convert.ToInt32(line.Split()[1]);
+//    Console.WriteLine(pair.Key + " = " + pair.Value);
+//}
+
+
+
+
 
 
 
